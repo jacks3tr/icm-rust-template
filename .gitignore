@@ -1,0 +1,20 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# Python & ICM tooling caches
+__pycache__/
+*.py[cod]
+_icm/_tools/*.jsonl
+_icm/_tools/viz.html
+
+# Secrets & local env (hard boundary — never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Ephemeral scratch inside branch-scoped task folders
+work/**/tmp/

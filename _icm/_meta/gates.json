@@ -1,0 +1,39 @@
+{
+  "token_budgets": {
+    "l0_max_lines": 60,
+    "l0_l1_max_tokens": 1100,
+    "stage_max_tokens": 8000,
+    "stage_warn_tokens": 6000
+  },
+  "review_circuit_breaker": {
+    "default_passes": 1,
+    "max_rounds": 2,
+    "max_diff_growth_pct": 25
+  },
+  "diff_guard": {
+    "forbidden_path_globs": [
+      ".env",
+      ".env.*",
+      "*.pem",
+      "*.key",
+      "**/prod/**",
+      "**/production/**"
+    ],
+    "protected_shelf_globs": [
+      "docs/standards.md",
+      "_icm/_meta/gates.json"
+    ],
+    "require_track_l_globs": [
+      "**/migrations/**",
+      "**/auth/**",
+      "**/billing/**"
+    ]
+  },
+  "verify_commands": {
+    "fmt": "cargo fmt --all -- --check",
+    "lint": "cargo clippy --all-targets --all-features -- -D warnings",
+    "typecheck": "cargo check --all-targets --all-features",
+    "test": "cargo test --all-features",
+    "build": "cargo build --all-targets"
+  }
+}

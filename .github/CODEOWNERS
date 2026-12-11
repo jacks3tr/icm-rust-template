@@ -1,0 +1,13 @@
+# Deployment-layer governance — enforces human approval on workspace rules, gates, ADRs, CI, and high-risk Rust boundaries.
+
+/AGENTS.md                  @jacks3tr
+/CONTEXT.md                 @jacks3tr
+/docs/standards.md          @jacks3tr
+/docs/adr/                  @jacks3tr
+/_icm/_meta/gates.json      @jacks3tr
+/.github/                   @jacks3tr
+
+# High-risk boundaries (also require Track L in _icm/_meta/gates.json)
+**/migrations/              @jacks3tr
+**/auth/                    @jacks3tr
+**/billing/                 @jacks3tr
